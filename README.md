@@ -6,7 +6,7 @@ A download-first MetaRepo for Harzva: APK, EXE, desktop builds, CLI packages, re
 
 [Live Atlas](https://harzva.github.io/harzva-project-atlas/) | [Release Hub](https://github.com/Harzva/harzva-release-hub) | [Pages Hub](https://github.com/Harzva/harzva-pages-hub) | [Skills Hub](https://github.com/Harzva/harzva-skills-hub)
 
-![Downloads](https://img.shields.io/badge/artifacts-91-111111?style=for-the-badge) ![Releases](https://img.shields.io/badge/releases-29-F05A28?style=for-the-badge) ![Pages](https://img.shields.io/badge/pages-44-2D9CDB?style=for-the-badge) ![Auto Update](https://img.shields.io/badge/update-daily-6B8E23?style=for-the-badge)
+![Downloads](https://img.shields.io/badge/artifacts-91-111111?style=for-the-badge) ![Releases](https://img.shields.io/badge/releases-29-F05A28?style=for-the-badge) ![Pages](https://img.shields.io/badge/pages-45-2D9CDB?style=for-the-badge) ![Auto Update](https://img.shields.io/badge/update-daily-6B8E23?style=for-the-badge)
 
 </div>
 
@@ -28,8 +28,8 @@ Downloads are grouped by repository function so APK, EXE, package, archive, and 
 
 | Download | Repo | Kind | Version | Size | Downloads | Published |
 |---|---|---:|---:|---:|---:|---:|
-| [DotCrew-dotcrew-v0.2.3-macos.zip](https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/DotCrew-dotcrew-v0.2.3-macos.zip) | [dot-autoloop](https://github.com/Harzva/dot-autoloop) | Archive | [dotcrew-v0.2.3](https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3) | 2.5 MB | 1 | 2026-12-24 |
-| [Bot.Studio-1.0.39-arm64.dmg](https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg) | [bot-studio](https://github.com/Harzva/bot-studio) | macOS | [v1.0.39](https://github.com/Harzva/bot-studio/releases/tag/v1.0.39) | 395.4 MB | 3 | 2026-12-13 |
+| [DotCrew-dotcrew-v0.2.3-macos.zip](https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/DotCrew-dotcrew-v0.2.3-macos.zip) | [dot-autoloop](https://github.com/Harzva/dot-autoloop) | Archive | [dotcrew-v0.2.3](https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3) | 2.5 MB | 2 | 2026-12-24 |
+| [Bot.Studio-1.0.39-arm64.dmg](https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg) | [bot-studio](https://github.com/Harzva/bot-studio) | macOS | [v1.0.39](https://github.com/Harzva/bot-studio/releases/tag/v1.0.39) | 395.4 MB | 6 | 2026-12-13 |
 | [desktop-plugin-catalog-algorithm-lab.json](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-algorithm-lab.json) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Release Asset | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 17.9 KB | 14 | 2026-12-13 |
 | [desktop-plugin-catalog-botbar.json](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-botbar.json) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Release Asset | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 3.6 KB | 18 | 2026-12-13 |
 | [desktop-plugin-catalog-mac-computer.json](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-mac-computer.json) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Release Asset | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 5.2 KB | 17 | 2026-12-13 |
@@ -40,7 +40,7 @@ Downloads are grouped by repository function so APK, EXE, package, archive, and 
 | [desktop-plugin-catalog.json](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Release Asset | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 91.1 KB | 26 | 2026-12-13 |
 | [openbot-dsh-desktop-capture-0.3.3.tgz](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.3.tgz) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Archive | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 240.0 KB | 0 | 2026-12-13 |
 | [openbot-dsh-desktop-capture-0.3.5.tgz](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.5.tgz) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Archive | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 240.1 KB | 1 | 2026-12-13 |
-| [appcast.xml](https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml) | [EdgeDeck](https://github.com/Harzva/EdgeDeck) | Release Asset | [v0.9.6](https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.6) | 1.0 KB | 13 | 2026-12-12 |
+| [appcast.xml](https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml) | [EdgeDeck](https://github.com/Harzva/EdgeDeck) | Release Asset | [v0.9.6](https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.6) | 1.0 KB | 14 | 2026-12-12 |
 | [EdgeDeck-0.9.6.dmg](https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.dmg) | [EdgeDeck](https://github.com/Harzva/EdgeDeck) | macOS | [v0.9.6](https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.6) | 34.6 MB | 4 | 2026-12-12 |
 | [EdgeDeck-0.9.6.zip](https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.zip) | [EdgeDeck](https://github.com/Harzva/EdgeDeck) | Archive | [v0.9.6](https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.6) | 30.5 MB | 4 | 2026-12-12 |
 | [SHA256SUMS.txt](https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/SHA256SUMS.txt) | [EdgeDeck](https://github.com/Harzva/EdgeDeck) | Release Asset | [v0.9.6](https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.6) | 248 B | 2 | 2026-12-12 |
@@ -65,15 +65,15 @@ Downloads are grouped by repository function so APK, EXE, package, archive, and 
 | Download | Repo | Kind | Version | Size | Downloads | Published |
 |---|---|---:|---:|---:|---:|---:|
 | [openbot-dsh-superterminal-0.2.3.tgz](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-superterminal-0.2.3.tgz) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Archive | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 150.6 KB | 0 | 2026-12-13 |
-| [dsh-cli-store-0.3.0.tgz](https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz) | [dsh-cli-store](https://github.com/Harzva/dsh-cli-store) | Archive | [v0.3.0](https://github.com/Harzva/dsh-cli-store/releases/tag/v0.3.0) | 24.2 KB | 6415 | 2026-08-20 |
+| [dsh-cli-store-0.3.0.tgz](https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz) | [dsh-cli-store](https://github.com/Harzva/dsh-cli-store) | Archive | [v0.3.0](https://github.com/Harzva/dsh-cli-store/releases/tag/v0.3.0) | 24.2 KB | 6436 | 2026-08-20 |
 | [gitmarket-linux-x86_64.tar.gz](https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-linux-x86_64.tar.gz) | [GitReleaseMarket](https://github.com/Harzva/GitReleaseMarket) | Archive | [v0.3.8](https://github.com/Harzva/GitReleaseMarket/releases/tag/v0.3.8) | 16.1 MB | 1 | 2026-06-21 |
 
 ### AI Agent Systems
 
 | Download | Repo | Kind | Version | Size | Downloads | Published |
 |---|---|---:|---:|---:|---:|---:|
-| [context-wrapped.html](https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/context-wrapped.html) | [context-wrapped](https://github.com/Harzva/context-wrapped) | Release Asset | [v2.3.1](https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1) | 1.2 MB | 1 | 2026-12-24 |
-| [SHA256SUMS.txt](https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/SHA256SUMS.txt) | [context-wrapped](https://github.com/Harzva/context-wrapped) | Release Asset | [v2.3.1](https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1) | 87 B | 1 | 2026-12-24 |
+| [context-wrapped.html](https://github.com/Harzva/context-wrapped/releases/download/v2.4.0/context-wrapped.html) | [context-wrapped](https://github.com/Harzva/context-wrapped) | Release Asset | [v2.4.0](https://github.com/Harzva/context-wrapped/releases/tag/v2.4.0) | 1.2 MB | 2 | 2026-12-26 |
+| [SHA256SUMS.txt](https://github.com/Harzva/context-wrapped/releases/download/v2.4.0/SHA256SUMS.txt) | [context-wrapped](https://github.com/Harzva/context-wrapped) | Release Asset | [v2.4.0](https://github.com/Harzva/context-wrapped/releases/tag/v2.4.0) | 87 B | 3 | 2026-12-26 |
 | [SHA256SUMS.txt](https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/SHA256SUMS.txt) | [dot-autoloop](https://github.com/Harzva/dot-autoloop) | Release Asset | [dotcrew-v0.2.3](https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3) | 99 B | 1 | 2026-12-24 |
 | [awesome-bot-all-en-v0.5.0.fleet.json](https://github.com/Harzva/awesome-bot/releases/download/v0.5.0/awesome-bot-all-en-v0.5.0.fleet.json) | [awesome-bot](https://github.com/Harzva/awesome-bot) | Release Asset | [v0.5.0](https://github.com/Harzva/awesome-bot/releases/tag/v0.5.0) | 406.9 KB | 3 | 2026-10-20 |
 | [awesome-bot-all-v0.5.0.fleet.json](https://github.com/Harzva/awesome-bot/releases/download/v0.5.0/awesome-bot-all-v0.5.0.fleet.json) | [awesome-bot](https://github.com/Harzva/awesome-bot) | Release Asset | [v0.5.0](https://github.com/Harzva/awesome-bot/releases/tag/v0.5.0) | 352.3 KB | 4 | 2026-10-20 |
@@ -85,7 +85,7 @@ Downloads are grouped by repository function so APK, EXE, package, archive, and 
 | [release-manifest.json](https://github.com/Harzva/awesome-bot/releases/download/v0.5.0/release-manifest.json) | [awesome-bot](https://github.com/Harzva/awesome-bot) | Release Asset | [v0.5.0](https://github.com/Harzva/awesome-bot/releases/tag/v0.5.0) | 307.3 KB | 3 | 2026-10-20 |
 | [RELEASE_NOTES.md](https://github.com/Harzva/awesome-bot/releases/download/v0.5.0/RELEASE_NOTES.md) | [awesome-bot](https://github.com/Harzva/awesome-bot) | Release Asset | [v0.5.0](https://github.com/Harzva/awesome-bot/releases/tag/v0.5.0) | 1.6 KB | 3 | 2026-10-20 |
 | [SHA256SUMS](https://github.com/Harzva/awesome-bot/releases/download/v0.5.0/SHA256SUMS) | [awesome-bot](https://github.com/Harzva/awesome-bot) | Release Asset | [v0.5.0](https://github.com/Harzva/awesome-bot/releases/tag/v0.5.0) | 888 B | 3 | 2026-10-20 |
-| [dsh-agent-project-sync-0.1.0.tgz](https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz) | [dsh-agent-project-sync](https://github.com/Harzva/dsh-agent-project-sync) | Archive | [v0.1.0](https://github.com/Harzva/dsh-agent-project-sync/releases/tag/v0.1.0) | 13.7 KB | 6621 | 2026-08-23 |
+| [dsh-agent-project-sync-0.1.0.tgz](https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz) | [dsh-agent-project-sync](https://github.com/Harzva/dsh-agent-project-sync) | Archive | [v0.1.0](https://github.com/Harzva/dsh-agent-project-sync/releases/tag/v0.1.0) | 13.7 KB | 6642 | 2026-08-23 |
 | [elsevier-skills-v2.7.0.zip](https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip) | [pami-skill-suites](https://github.com/Harzva/pami-skill-suites) | Archive | [v2.7.0](https://github.com/Harzva/pami-skill-suites/releases/tag/v2.7.0) | 50.8 MB | 19 | 2026-06-18 |
 | [ieee-skills-v2.7.0.zip](https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip) | [pami-skill-suites](https://github.com/Harzva/pami-skill-suites) | Archive | [v2.7.0](https://github.com/Harzva/pami-skill-suites/releases/tag/v2.7.0) | 88.5 MB | 13 | 2026-06-18 |
 | [journal-skill-suites-v2.7.0.zip](https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip) | [pami-skill-suites](https://github.com/Harzva/pami-skill-suites) | Archive | [v2.7.0](https://github.com/Harzva/pami-skill-suites/releases/tag/v2.7.0) | 142.1 MB | 11 | 2026-06-18 |
@@ -96,7 +96,7 @@ Downloads are grouped by repository function so APK, EXE, package, archive, and 
 
 | Download | Repo | Kind | Version | Size | Downloads | Published |
 |---|---|---:|---:|---:|---:|---:|
-| [harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz](https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz) | [dsh-obsidian](https://github.com/Harzva/dsh-obsidian) | Archive | [v0.1.0-alpha.0](https://github.com/Harzva/dsh-obsidian/releases/tag/v0.1.0-alpha.0) | 20.9 KB | 6125 | 2026-08-19 |
+| [harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz](https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz) | [dsh-obsidian](https://github.com/Harzva/dsh-obsidian) | Archive | [v0.1.0-alpha.0](https://github.com/Harzva/dsh-obsidian/releases/tag/v0.1.0-alpha.0) | 20.9 KB | 6146 | 2026-08-19 |
 
 ### General Utilities
 
@@ -104,7 +104,7 @@ Downloads are grouped by repository function so APK, EXE, package, archive, and 
 |---|---|---:|---:|---:|---:|---:|
 | [AUDIT-REPORT.md](https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md) | [bot-studio](https://github.com/Harzva/bot-studio) | Release Asset | [v1.0.39](https://github.com/Harzva/bot-studio/releases/tag/v1.0.39) | 3.9 KB | 4 | 2026-12-13 |
 | [release-check.json](https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json) | [bot-studio](https://github.com/Harzva/bot-studio) | Release Asset | [v1.0.39](https://github.com/Harzva/bot-studio/releases/tag/v1.0.39) | 15.3 KB | 2 | 2026-12-13 |
-| [SHA256SUMS](https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS) | [bot-studio](https://github.com/Harzva/bot-studio) | Release Asset | [v1.0.39](https://github.com/Harzva/bot-studio/releases/tag/v1.0.39) | 94 B | 4 | 2026-12-13 |
+| [SHA256SUMS](https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS) | [bot-studio](https://github.com/Harzva/bot-studio) | Release Asset | [v1.0.39](https://github.com/Harzva/bot-studio/releases/tag/v1.0.39) | 94 B | 6 | 2026-12-13 |
 | [openbot-algorithm-lab-0.1.0.tgz](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-algorithm-lab-0.1.0.tgz) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Archive | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 5.6 KB | 0 | 2026-12-13 |
 | [openbot-asset-evolution-0.1.1.tgz](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-asset-evolution-0.1.1.tgz) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Archive | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 4.1 KB | 1 | 2026-12-13 |
 | [openbot-botbar-0.1.0.tgz](https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-botbar-0.1.0.tgz) | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Archive | [bot-studio-plugins-1.0.39](https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39) | 2.6 KB | 0 | 2026-12-13 |
@@ -131,9 +131,9 @@ Downloads are grouped by repository function so APK, EXE, package, archive, and 
 | [SHA256SUMS](https://github.com/Harzva/dsh-wechat-usechat/releases/download/v0.1.0/SHA256SUMS) | [dsh-wechat-usechat](https://github.com/Harzva/dsh-wechat-usechat) | Release Asset | [v0.1.0](https://github.com/Harzva/dsh-wechat-usechat/releases/tag/v0.1.0) | 102 B | 0 | 2026-10-26 |
 | [harzva-dsh-session-folders-0.1.0.tgz](https://github.com/Harzva/dsh-session-folders/releases/download/v0.1.0/harzva-dsh-session-folders-0.1.0.tgz) | [dsh-session-folders](https://github.com/Harzva/dsh-session-folders) | Archive | [v0.1.0](https://github.com/Harzva/dsh-session-folders/releases/tag/v0.1.0) | 5.4 KB | 23 | 2026-09-03 |
 | [harness-flow-dsh-voice-0.1.0.tgz](https://github.com/Harzva/dsh-voice/releases/download/v0.1.0/harness-flow-dsh-voice-0.1.0.tgz) | [dsh-voice](https://github.com/Harzva/dsh-voice) | Archive | [v0.1.0](https://github.com/Harzva/dsh-voice/releases/tag/v0.1.0) | 46.3 KB | 18 | 2026-08-21 |
-| [dsh-control-plane-0.1.0.tgz](https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz) | [dsh-control-plane](https://github.com/Harzva/dsh-control-plane) | Archive | [v0.1.0](https://github.com/Harzva/dsh-control-plane/releases/tag/v0.1.0) | 104.3 KB | 5736 | 2026-08-21 |
+| [dsh-control-plane-0.1.0.tgz](https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz) | [dsh-control-plane](https://github.com/Harzva/dsh-control-plane) | Archive | [v0.1.0](https://github.com/Harzva/dsh-control-plane/releases/tag/v0.1.0) | 104.3 KB | 5757 | 2026-08-21 |
 | [dsh-j-space-0.1.0.tgz](https://github.com/Harzva/dsh-j-space/releases/download/v0.1.0/dsh-j-space-0.1.0.tgz) | [dsh-j-space](https://github.com/Harzva/dsh-j-space) | Archive | [v0.1.0](https://github.com/Harzva/dsh-j-space/releases/tag/v0.1.0) | 86.9 KB | 10 | 2026-08-20 |
-| [harness-flow-dsh-uvm-0.1.0-alpha.1.tgz](https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz) | [dsh-uvm](https://github.com/Harzva/dsh-uvm) | Archive | [v0.1.0-alpha.1](https://github.com/Harzva/dsh-uvm/releases/tag/v0.1.0-alpha.1) | 20.5 KB | 6663 | 2026-08-19 |
+| [harness-flow-dsh-uvm-0.1.0-alpha.1.tgz](https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz) | [dsh-uvm](https://github.com/Harzva/dsh-uvm) | Archive | [v0.1.0-alpha.1](https://github.com/Harzva/dsh-uvm/releases/tag/v0.1.0-alpha.1) | 20.5 KB | 6684 | 2026-08-19 |
 
 ## Release Pages Without Direct Assets
 
@@ -158,7 +158,7 @@ Downloads are grouped by repository function so APK, EXE, package, archive, and 
 | Category | Repositories |
 |---|---:|
 | AI Agents and LLM Systems | 24 |
-| Pages and Live Demos | 33 |
+| Pages and Live Demos | 34 |
 | Release-ready Apps and Tools | 4 |
 | Skills and Agent Workflows | 53 |
 | Developer Tools and Infrastructure | 1 |
@@ -232,5 +232,5 @@ This MetaRepo refreshes itself with GitHub Actions.
 - Data source: GitHub REST API.
 - Privacy default: public repositories only.
 - Private mode: set `META_INCLUDE_PRIVATE=true` and provide `META_GITHUB_TOKEN` only when the meta repository is private.
-- Generated at: `2026-12-25T10:29:56.270638+00:00`.
+- Generated at: `2026-12-26T09:57:58.027291+00:00`.
 - Private repositories omitted from this public output: `13`.
